@@ -42,6 +42,14 @@ Amplitude and Frequency Values:
 **Generic/Fluke:** Place the DMM probes in the corresponding outlets on the proto board, and record the values. In order to determine the midpoint-to-peak value of amplitude, multiple the recorded value by 2.Then set the DMMS to the frequency setting and record the values. 
 
 # Test Results
+**Resistor Values:**
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20Resistors.png)
+**Capacitor Values:**
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20Capacitors.png)
+**Power Supply as measured by the Fluke:**
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20voltages.png)
+**Amplitude from Midpoint to Peak:**
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20amp.png)
 
 # Discussion
 On initial testing of the capacitors, we made an error by using the generic multimeter rather than the Precision 815. The values we found were far smaller than the values found through other means. Fortunately, we corrected our mistake at the end of the lab time and found values with the correct instrument. These values were consistent with what we had found previously.
