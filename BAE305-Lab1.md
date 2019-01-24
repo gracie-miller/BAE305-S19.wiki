@@ -5,8 +5,16 @@
 The goal of this lab was to find values using various instruments and techniques to ensure that the different strategies of obtaining data agreed with one another. The resistance of four resistors were found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
 
 # Materials
-* Resistors:4.7 MΩ, 270 kΩ, 82 Ω, 1.2 kΩ
-* Capacitors:100 µF, 10 µF, 1 µF, 0.01 µF
+* Resistors
+   * 4.7 MΩ
+   * 270 kΩ
+   * 82 Ω
+   * 1.2 kΩ
+* Capacitors
+   * 100 µF
+   * 10 µF
+   * 1 µF
+   * 0.01 µF
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
