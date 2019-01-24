@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
-The goal of this lab was to find values using various instruments and techniques to ensure that the different strategies of obtaining data agreed with one another. The resistance of four resistors were found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
+The goal of this lab was to find values using various instruments and techniques to ensure that we understand how to use the equipment in the future. The resistance of four resistors were found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
 
 # Materials
 * Resistors
