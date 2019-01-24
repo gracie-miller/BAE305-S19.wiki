@@ -2,7 +2,7 @@
 
 # By: Gracie Miller and Rachel Rohrer
 # Summary
-The goal of this lab was to find values using various instruments and techniques to ensure that the different strategies of obtaining data agreed with one another. We found the resistance of four resistors, capacitance of four capacitors (two ceramic and two electrolytic), tested the voltage created by a power source, and measured the amplitude and frequency of a 2kHz sin wave produced by a function generator.
+The goal of this lab was to find values using various instruments and techniques to ensure that the different strategies of obtaining data agreed with one another. The resistance of four resistors were found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
 
 # Materials
 * Resistors:4.7 MΩ, 270 kΩ, 82 Ω, 1.2 kΩ
@@ -23,15 +23,16 @@ The goal of this lab was to find values using various instruments and techniques
 * Precision 815
 
 # Test Procedures
-**Resistor Values:**
+### Resistor Values:
 For each resistor, we first read its advertised resistance using its color code. A table in Excel was used to calculate the maximum and minimum values of the resistor based on its tolerance. The DMMs were set to Ω and their probes were placed directly (one DMM at a time) on the resistors’ wires to measure their actual resistance.
 
-**Capacitor Values:**
-The above method was repeated to measure the capacitance. However, the DMMS were set to measure capacitance (Farads) not resistances (Ohms).
+### Capacitor Values:
+The above method was repeated to measure the capacitance. However, the DMMs were set to measure capacitance (Farads) not resistances (Ohms).
 
-**Voltage Values:**
-Once the DC Power Supply was turned on, it was set to V1 and the voltage was to set to +1.5V, +7.0V, and +12.5V respectively. Before setting the voltage to a different value, the probes of the Fluke DMM were placed in the corresponding V1 outlets. The measured voltages were recorded. This process was repeated for the V2 setting of the DC Power Supply and then once more for the 5V setting. 
-Amplitude and Frequency Values:
+### Voltage Values:
+After turning the DC Power Supply on, it was set on V1 and the voltage was to set to +1.5V. The probes of the DMM were placed in corresponding V1 outlets and the voltage was measured. This was repeated on V1 for +7.0V and +12.5V. The power supply was then switched to V2 and values of +1.5V, +7.0V, and +12.5V were again measured. The process was repeated once more for the DC Power Supply set on the 5V setting. 
+
+### Amplitude and Frequency Values:
 
 **“Counting Squares”:** From the midpoint of the sine wave, count the boxes on the oscilloscope to the peak of the wave. Multiply the number of boxes counted by the voltage being supplies. In this case the voltage being supplied was 200mV. This value is the amplitude of the wave. To determine the frequency, count the number of boxes from peak to peak and multiply by  the period of the wave and then inverse this value. In this case the period was 100s.
 
@@ -42,14 +43,6 @@ Amplitude and Frequency Values:
 **Generic/Fluke:** Place the DMM probes in the corresponding outlets on the proto board, and record the values. In order to determine the midpoint-to-peak value of amplitude, multiple the recorded value by 2.Then set the DMMS to the frequency setting and record the values. 
 
 # Test Results
-**Resistor Values:**
-![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20Resistors.png)
-**Capacitor Values:**
-![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20Capacitors.png)
-**Power Supply as measured by the Fluke:**
-![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20voltages.png)
-**Amplitude from Midpoint to Peak:**
-![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19-Lab1/master/Lab1%20amp.png)
 
 # Discussion
 On initial testing of the capacitors, we made an error by using the generic multimeter rather than the Precision 815. The values we found were far smaller than the values found through other means. Fortunately, we corrected our mistake at the end of the lab time and found values with the correct instrument. These values were consistent with what we had found previously.
