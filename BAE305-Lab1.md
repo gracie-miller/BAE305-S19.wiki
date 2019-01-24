@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
-The goal of this lab was to find values using various instruments and techniques to ensure that we understand how to use the equipment in the future. The resistance of four resistors were found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
+The goal of this lab was to find values using various instruments and techniques to ensure that we understand how to use the equipment in the future. The resistance of four resistors was found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
 
 # Materials
 * Resistors
@@ -38,7 +38,7 @@ For each resistor, we first read its advertised resistance using its color code.
 The above method was repeated to measure the capacitance. However, the instruments used were the Fluke DMM and the Precision 815. The FLuke DMM was set to measure capacitance (Farads) not resistances (Ohms).
 
 ### Voltage Values:
-After turning the DC Power Supply on, it was set on V1 and the voltage was to set to +1.5V. The probes of the Fluke DMM were placed in corresponding V1 outlets and the voltage was measured. This was repeated on V1 for +7.0V and +12.5V. The power supply was then switched to V2 and values of +1.5V, +7.0V, and +12.5V were again measured. The process was repeated once more for the DC Power Supply on the 5V setting. 
+After turning the DC Power Supply on, it was set on V1 and the voltage was to set to +1.5V. The probes of the Fluke DMM were placed in corresponding V1 outlets and the voltage was measured. This was repeated on V1 for +7.0V and +12.5V. The power supply was then switched to V2 and values of +1.5V, +7.0V, and +12.5V were again measured. The process was repeated once more on V1 and V2 for the DC Power Supply on the 5V setting. 
 
 ### Amplitude and Frequency Values:
 
