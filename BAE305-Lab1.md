@@ -1,6 +1,6 @@
 # Lab 1 - Well-Equipped
 
-# By: Gracie Miller and Rachel Rohrer
+## By: Gracie Miller and Rachel Rohrer
 # Summary
 The goal of this lab was to find values using various instruments and techniques to ensure that the different strategies of obtaining data agreed with one another. The resistance of four resistors were found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
 
@@ -43,6 +43,17 @@ After turning the DC Power Supply on, it was set on V1 and the voltage was to se
 **Generic/Fluke:** Place the DMM probes in the corresponding outlets on the proto board, and record the values. In order to determine the midpoint-to-peak value of amplitude, multiple the recorded value by 2.Then set the DMMS to the frequency setting and record the values. 
 
 # Test Results
+**Resistor Values:**
+![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20Resistors.png)
+
+**Capacitor Values:**
+![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20Capacitors.png)
+
+**Voltage Values:**
+![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20voltages.png)
+
+**Amplitude and Frequency Values:**
+![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20amp.png)
 
 # Discussion
 On initial testing of the capacitors, we made an error by using the generic multimeter rather than the Precision 815. The values we found were far smaller than the values found through other means. Fortunately, we corrected our mistake at the end of the lab time and found values with the correct instrument. These values were consistent with what we had found previously.
