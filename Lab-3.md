@@ -16,10 +16,10 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 # Test Equipment
 * Multimeter (specify which one later)
 * circuit simulator analysis thing
-List multimeters and other equipment used for testing and creating results.
 # Test Procedures
-How did you test the system to get your results
+1. For each circuit, measure the voltage drop across each resistor by placing the leads of the DMM on each side of the resistor and record the values.
+2. for the circuit simulator, click run on the LT Spice analysis. Check the box for Transient Analysis and set the time for a small increment. When using the simulator to measure current through resistors, be sure the use the probe function and add the probes for the necessary resistors. Record the values.
 # Test Results
-What are your results?
+Add excel sheet displaying the tables and such.
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Answer the questions here. 
