@@ -5,7 +5,14 @@
 The goal of this lab was to get acquainted with using a circuit simulator to analyze circuits. After building a physical circuit using a breadboard, the voltage across various resistors within the circuit were measured. Then the same circuit was built within the circuit simulator and that simulated voltage drop across resistors and currents through resistors were recorded. For the most part, we found that the circuit simulator was consistent with the physical measurements. 
 # Materials
 * Breadboard
-* resistors (MAKE SURE TO ADD WHICH RESISTORS WERE USED HERE)
+* resistors
+   * 1K ohm
+   * 2.2K ohm
+   * 5.1K ohm
+   * 4.7K ohm
+   * 
+   * 
+   * 
 * connecting wires
 * voltage provider
 # Assembly Procedures
