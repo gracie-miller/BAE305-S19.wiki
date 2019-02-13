@@ -1,8 +1,8 @@
 # Lab 3 - Circuit Simulation
 
-# By: Gracie Miller and Rachel Rohrer
+## By: Gracie Miller and Rachel Rohrer
 # Summary
-The goal of this lab was to get acquainted with using a circuit simulator to analyze circuits. After building a physical circuit using a breadboard, the voltage across various resistors within the circuit were measured. Then the same circuit was built within the circuit simulator and that simulated voltage drop across resistors and currents through resistors were recorded. For the most part, we found that the circuit simulator was consistent with the physical measurements. 
+The goal of this lab was to get acquainted with using a circuit simulator to analyze circuits. After building a physical circuit using a breadboard, the voltages across various resistors within the circuit were measured. Then the same circuits were built within the circuit simulator and those simulated voltage drops across resistors and currents through resistors were recorded. For the most part, we found that the circuit simulator was consistent with the physical measurements. 
 # Materials
 * JAMECO Breadboard JE27
 * resistors
