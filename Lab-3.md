@@ -4,17 +4,19 @@
 # Summary
 The goal of this lab was to get acquainted with using a circuit simulator to analyze circuits. After building a physical circuit using a breadboard, the voltage across various resistors within the circuit were measured. Then the same circuit was built within the circuit simulator and that simulated voltage drop across resistors and currents through resistors were recorded. For the most part, we found that the circuit simulator was consistent with the physical measurements. 
 # Materials
-* Breadboard
+* JAMECO Breadboard JE27
 * resistors
+   * 200 ohm
+   * 470 ohm
    * 1K ohm
    * 2.2K ohm
-   * 5.1K ohm
+   * 3.3K ohm
    * 4.7K ohm
-   * 
-   * 
-   * 
+   * 5.1K ohm
+   * 6.8K ohm
+   * 10K ohm
 * connecting wires
-* voltage provider
+* Global Specialties 1301A Power Supply
 # Assembly Procedures
 1. Build the first circuit according to the given schematic. Set the voltage provider to 10V. ***INSERT PICTURE***
 2. Build the same circuit in the circuit simulator. *** INSERT PICTURE**
