@@ -41,9 +41,10 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 ### Part 3:
 This circuit was used to calculate the results
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%203%20Part%203.png)
+
 Using the voltage division formula shown, an excel formula was derived to find the sensor resistance (R2) using the max unknown resistance (R1 on the circuit diagram, R? on the spreadsheet)
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-3%20results.png)
-The excel formula referenced appropriate cells to accomplish ((Vout/Vin)*R?)/(1-(Vou/Vin))
+The excel formula referenced appropriate cells to accomplish ((Vout/Vin)*R?) / (1-(Vou/Vin))
 # Discussion
 * Q1: As it can be seen in the above table, the currents I5, I6, and I7 entering and leaving the node equals zero. 
      (-1.08+0.00978+1.07)mA ~ 0mA
