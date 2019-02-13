@@ -41,11 +41,11 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 * Part 3:
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-3%20results.png)
 # Discussion
-Q1: As it can be seen in the above table, the currents I5, I6, and I7 entering and leaving the node equals zero. 
+* Q1: As it can be seen in the above table, the currents I5, I6, and I7 entering and leaving the node equals zero. 
      (-1.08+0.00978+1.07)mA ~ 0mA
-Q2: The voltage across the branch containing R2 and R3 was very close to the voltage across the branch containing R4. This is because the voltage across the same components in parallel is the same, and the combined resistance of R2 and R3 is relatively close to 10K ohms.
-Q3: There is a difference in the voltage across some branches because the not all the branches contain components of similar resistances to one another. 
-Q4: As can be seen in the results for Part 3, when Vout = 3.63V R2 = 12.4K ohms.
-Q5: When Vout = 0.354V, R2 = 921 ohms.
-Q6: When Vout = 1.09V, R2 = 3.0K ohms.
-Q7: If the maximum current for the sensor is 0.4mA, the sensor will still work because the maximum current for the circuit is 0.394mA 
+* Q2: The voltage across the branch containing R2 and R3 was very close to the voltage across the branch containing R4. This is because the voltage across the same components in parallel is the same, and the combined resistance of R2 and R3 is relatively close to 10K ohms.
+* Q3: There is a difference in the voltage across some branches because the not all the branches contain components of similar resistances to one another. 
+* Q4: As can be seen in the results for Part 3, when Vout = 3.63V R2 = 12.4K ohms.
+* Q5: When Vout = 0.354V, R2 = 921 ohms.
+* Q6: When Vout = 1.09V, R2 = 3.0K ohms.
+* Q7: If the maximum current for the sensor is 0.4mA, the sensor will still work because the maximum current for the circuit is 0.394mA 
