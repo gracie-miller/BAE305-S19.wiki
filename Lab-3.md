@@ -34,11 +34,11 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 1. For each circuit, measure the voltage drop across each resistor by placing the leads of the DMM on each side of the resistor and record the values.
 2. For the circuit simulator, click run on the LT Spice analysis. Check the box for Transient Analysis and set the time for a small increment. When using the simulator to measure current through resistors, be sure the use the probe function and add the probes for the necessary resistors. Record the values.
 # Test Results
-* Part 1:
+### Part 1:
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-1%20results.png)
-* Part 2:
+### Part 2:
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-2%20results.png)
-* Part 3:
+### Part 3:
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-3%20results.png)
 # Discussion
 * Q1: As it can be seen in the above table, the currents I5, I6, and I7 entering and leaving the node equals zero. 
