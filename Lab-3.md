@@ -21,16 +21,24 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 # Assembly Procedures
 1. Build the first circuit according to the given schematic. Set the voltage provider to 10V.
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003.1%20cir.JPG)
-2. Build the same circuit in the circuit simulator. *** INSERT PICTURE**
-3. Build the second circuit according to the provided schematic. Set the voltage provider to 20V. ***INSERT PICTURE***
-4. Build the same circuit in the circuit simulator. *** INSERT PICTURE***
+2. Build the same circuit in the circuit simulator. 
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-1%20sim.png)
+3. Build the second circuit according to the provided schematic. Set the voltage provider to 20V.
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003.2%20cir.JPG)
+4. Build the same circuit in the circuit simulator. 
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-2%20sim.png)
 # Test Equipment
 * Fluke 87 True RMS Multimeter
 * LT Spice Analysis program (through Partsim)
 # Test Procedures
 1. For each circuit, measure the voltage drop across each resistor by placing the leads of the DMM on each side of the resistor and record the values.
-2. for the circuit simulator, click run on the LT Spice analysis. Check the box for Transient Analysis and set the time for a small increment. When using the simulator to measure current through resistors, be sure the use the probe function and add the probes for the necessary resistors. Record the values.
+2. For the circuit simulator, click run on the LT Spice analysis. Check the box for Transient Analysis and set the time for a small increment. When using the simulator to measure current through resistors, be sure the use the probe function and add the probes for the necessary resistors. Record the values.
 # Test Results
-Add excel sheet displaying the tables and such.
+* Part 1:
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-1%20results.png)
+* Part 2:
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-2%20results.png)
+* Part 3:
+![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-3%20results.png)
 # Discussion
 Answer the questions here. 
