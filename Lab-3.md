@@ -21,6 +21,7 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 # Assembly Procedures
 1. Build the first circuit according to the given schematic. Set the voltage provider to 10V.
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003.1%20cir.JPG)
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%203%20Circuit%201.JPG)
 2. Build the same circuit in the circuit simulator. 
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-1%20sim.png)
 3. Build the second circuit according to the provided schematic. Set the voltage provider to 20V.
