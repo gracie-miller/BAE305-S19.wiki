@@ -26,6 +26,8 @@ The goal of this lab was to get acquainted with using a circuit simulator to ana
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-1%20sim.png)
 3. Build the second circuit according to the provided schematic. Set the voltage provider to 20V.
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003.2%20cir.JPG)
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%203%20Circuit%202%20original%20but%20rotated.jpg)
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%203%20Circuit%202.JPG)
 4. Build the same circuit in the circuit simulator. 
 ![](https://raw.githubusercontent.com/gracie-miller/BAE305-S19/master/Lab%2003-2%20sim.png)
 # Test Equipment
