@@ -16,16 +16,15 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
    * 1.5 MΩ
 * 8 pin DIP Op Amp
 * _Whatever the thing was called that spun and changed the input voltage?_
-
-   __*Varying Resistor??__
+   __Potentiometer??__
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
-1. Using the Op Amp, one 10 kΩ resistor, and two 68 kΩ resistors, build a circuit as shown
+1. Using the Op Amp, one 10 kΩ resistor, two 68 kΩ resistors, and the __potentiometer__, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%201.JPG)
-2. Using the Op Amp, one 10 kΩ, one 150 kΩ, one 8.2 kΩ and one 330 kΩ resistor, build a circuit as shown
+2. Using the Op Amp, one 10 kΩ, one 150 kΩ, one 8.2 kΩ, one 330 kΩ resistor, and the __potentiometer__, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%202.JPG)
-3. Using the Op Amp, one 270 kΩ, two 1kΩ, and one 1.5MΩ, build a circuit as shown
+3. Using the Op Amp, one 270 kΩ, two 1kΩ, one 1.5MΩ, and the __potentiometer__, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%203.JPG)
 
 # Test Equipment
@@ -34,23 +33,14 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
 
 # Test Procedures
 ### Circuit 1, Unity Gain:
-The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. After building the circuit, the power generator was set to eight different voltages and the output vol
+The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. After building the circuit, the power generator was set to __????__ V and the __potentiometer__ was wound to change the input voltage. One Fluke measured the input and the other Fluke measured the output. Both voltages were recorded as well as the calculated output voltage. The data is shown here:
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Results.png)
 
-### Capacitor Values:
-The above method was repeated to measure the capacitance. However, the instruments used were the Fluke DMM and the Precision 815. The FLuke DMM was set to measure capacitance (Farads) not resistances (Ohms).
+### Circuit 2, Moderate Gain:
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
 
-### Voltage Values:
-After turning the DC Power Supply on, it was set on V1 and the voltage was to set to +1.5V. The probes of the Fluke DMM were placed in corresponding V1 outlets and the voltage was measured. This was repeated on V1 for +7.0V and +12.5V. The power supply was then switched to V2 and values of +1.5V, +7.0V, and +12.5V were again measured. The process was repeated once more on V1 and V2 for the DC Power Supply on the 5V setting. 
-
-### Amplitude and Frequency Values:
-
-**“Counting Squares”:** The number of boxes from the midpoint to the peak of the sin wave on the oscilloscope were counted. This number was then multiplied by the voltage being supplied, in this case being 200mV. This was the amplitude of the wave. To determine the frequency, the number of boxes from peak to peak was counted and this number was multiplied by the period of the wave, in this case being 100s. The inverse of that value was the frequency as frequency is the inverse of period.
-
-**Cursors:** The cursor function of the oscilloscope was selected, and the oscilloscope was set to the voltage reading setting. The cursors were then moved so that one was placed at the midpoint of the wave and the other was placed at the peak of the wave. The ΔV was then recorded as the amplitude of the wave. To determine the frequency, the oscilloscope was set to the period or frequency setting. The cursors were then moved so that they were placed in a peak-to-peak position, and the frequency was recorded. 
-
-**Oscilloscope Features:** The oscilloscope was set to read values received from channel 1. The oscilloscope displayed peak-to-trough values of amplitude, so the displayed ΔV was divided by 2 to determine from the midpoint to peak amplitude value. The frequency of the wave was directly displayed as a feature on the oscilloscope, and this value was recorded. 
-
-**Generic/Fluke:** The DMM probes were set to V and placed in the corresponding outlets on the proto board. In order to determine the midpoint-to-peak value of amplitude, the displayed value on the DMM was multiplied by the square root of two in order to convert from RMS. The DMMs were then set to the frequency setting and the values were recorded. 
+### Circuit 3, High Gain:
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
 
 # Test Results
 **Resistor Values:**
