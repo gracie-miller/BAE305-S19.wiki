@@ -34,6 +34,7 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
 # Test Procedures
 ### Finding True Values
 In order to ensure all calculations were done with correct values, the actual resistance of all the resistors were measured and recorded. The values are shown below:
+
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Actual%20Resistances.png)
 
 ### Circuit 1, Unity Gain:
