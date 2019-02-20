@@ -7,18 +7,18 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
 # Materials
 * Resistors
    * 10 kΩ
-   * (2) 68 kΩ
+   * Two 68 kΩ
    * 150 kΩ
    * 8.2 kΩ
    * 330 kΩ
-   * (2) 1 kΩ
+   * Two 1 kΩ
    * 270 kΩ
    * 1.5 MΩ
 * 8 pin DIP Op Amp
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
-1. Using the Op Amp, a 10 kΩ resistor, and two 68 kΩ resistors, build a circuit as shown
+1. Using the Op Amp, one 10 kΩ resistor, and two 68 kΩ resistors, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%201.JPG)
 2. Using the Op Amp, one 10 kΩ, one 150 kΩ, one 8.2 kΩ and one 330 kΩ resistor, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%202.JPG)
@@ -26,16 +26,12 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%203.JPG)
 
 # Test Equipment
-* Fluke 87 True RMS Multimeter
-* MY 69 Multimeter
+* Two Fluke 87 True RMS Multimeter
 * Global  Specialties 1301A Power Supply
-* Global Specialties 200kHz Function Generator 2001A
-* Tektronix TDS 2012 TWo Channel Digital Storage Oscilloscope
-* Precision 815
 
 # Test Procedures
-### Resistor Values:
-For each resistor, we first read its advertised resistance using its color code. A table in Excel was used to calculate the maximum and minimum values of the resistor based on its tolerance. The DMMs were set to Ohms and their probes were placed directly (one DMM at a time) on the resistors’ wires to measure their actual resistance.
+### Circuit 1, Unity Gain:
+The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. After building the circuit, the power generator was set to eight different voltages and the output vol
 
 ### Capacitor Values:
 The above method was repeated to measure the capacitance. However, the instruments used were the Fluke DMM and the Precision 815. The FLuke DMM was set to measure capacitance (Farads) not resistances (Ohms).
