@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller, Katelyn Rice, and Rachel Rohrer
 # Summary
-The goal of this lab was to examine the limitations of an Op Amp given three different gains. To achieve the varied gains, three different circuits were built. It was clear after collecting readings, the Op Amps reaches a voltage at which it can not amplify the input signal any more and so the output voltage plateaus.
+The goal of this lab was to examine the limitations of an Op Amp given three different gains. To achieve the varied gains, three different circuits were built. For each circuit, eight input voltages were recorded, the resulting output voltages were recorded, and the expected output voltage was calculated. After collecting all the readings, it was clear that the Op Amp reaches a voltage at which it can not amplify the input signal more and the output voltage plateaus.
 
 # Materials
 * Resistors
@@ -14,13 +14,16 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
    * (2) 1 kΩ
    * 270 kΩ
    * 1.5 MΩ
-* (1) 8 pin DIP Op Amp
+* 8 pin DIP Op Amp
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
-1. Measuring the resistance and capacitance did not require any assembly. See below for the Test Procedures of measuring the resistance and capacitance of electrical components. 
-2. Assembly for measuring the voltage of the DC power unit: Plug in the DC power supply and turn it on. Set output voltages of V1 and V2 to the appropriate voltage setting before measuring each. 
-3. For measuring the amplitude and frequency of the 2kHz sine wave: Connect the Function Generator to the proto board and to the oscilloscope. Set the Function Generator to produce a 2kHz sine wave. See below for test procedures regarding various methods to measure amplitude and frequency. 
+1. Using the Op Amp, a 10 kΩ resistor, and two 68 kΩ resistors, build a circuit as shown
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%201.JPG)
+2. Using the Op Amp, one 10 kΩ, one 150 kΩ, one 8.2 kΩ and one 330 kΩ resistor, build a circuit as shown
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%202.JPG)
+3. Using the Op Amp, one 270 kΩ, two 1kΩ, and one 1.5MΩ, build a circuit as shown
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%203.JPG)
 
 # Test Equipment
 * Fluke 87 True RMS Multimeter
