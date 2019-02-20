@@ -1,20 +1,20 @@
-# Lab 4 - Lab 4 Name goes here.
+# Lab 4 - Lab 4 Op Amps
 
-## By: Gracie Miller, Rachel Rohrer, and Katelyn Rice
+## By: Gracie Miller, Katelyn Rice, and Rachel Rohrer
 # Summary
-The goal of this lab was to find values using various instruments and techniques to ensure that we understand how to use the equipment in the future. The resistance of four resistors was found, as was the capacitance of four capacitors (two ceramic and two electrolytic). The voltage being produced by a power source was tested, and the amplitude and frequency of a 2kHz sin wave produced by a function generator were measured. Each value was found using multiple instruments.
+The goal of this lab was to examine the limitations of an Op Amp given three different gains. To achieve the varied gains, three different circuits were built. It was clear after collecting readings, the Op Amps reaches a voltage at which it can not amplify the input signal any more and so the output voltage plateaus.
 
 # Materials
 * Resistors
-   * 4.7 MΩ
+   * 10 kΩ
+   * (2) 68 kΩ
+   * 150 kΩ
+   * 8.2 kΩ
+   * 330 kΩ
+   * (2) 1 kΩ
    * 270 kΩ
-   * 82 Ω
-   * 1.2 kΩ
-* Capacitors
-   * 100 µF
-   * 10 µF
-   * 1 µF
-   * 0.01 µF
+   * 1.5 MΩ
+* (1) 8 pin DIP Op Amp
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
