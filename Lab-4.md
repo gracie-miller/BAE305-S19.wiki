@@ -15,6 +15,8 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
    * 270 kΩ
    * 1.5 MΩ
 * 8 pin DIP Op Amp
+* _Whatever the thing was called that spun and changed the input voltage?_
+   *__Varying Resistor??__
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
