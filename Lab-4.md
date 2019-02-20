@@ -32,9 +32,13 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
 * Global  Specialties 1301A Power Supply
 
 # Test Procedures
+### Finding True Values
+In order to ensure all calculations were done with correct values, the actual resistance of all the resistors were measured and recorded. The values are shown below:
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Actual%20Resistances.png)
 ### Circuit 1, Unity Gain:
 The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. After building the circuit, the power generator was set to __????__ V and the __potentiometer__ was wound to change the input voltage. One Fluke measured the input and the other Fluke measured the output. Both voltages were recorded as well as the calculated output voltage. The data is shown here:
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Results.png)
+The 
 
 ### Circuit 2, Moderate Gain:
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
@@ -43,19 +47,8 @@ The first circuit produces an output voltage of equal magnitude of the input but
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
 
 # Test Results
-**Resistor Values:**
-![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20Resistors.png)
 
-**Capacitor Values:**
-![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20Capacitors.png)
-
-**Voltage Values:**
-![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20voltages.png)
-
-**Amplitude and Frequency Values:**
-![](https://github.com/gracie-miller/BAE305-S19-Lab1/blob/master/Lab1%20amp.png)
 
 # Discussion
-On initial testing of the capacitors, we made an error by using the generic multimeter rather than the Precision 815. The values we found were far smaller than the values found through other means. Fortunately, we corrected our mistake at the end of the lab time and found values with the correct instrument. These values were consistent with what we had found previously.
-All of our measured resistance values were within the expected ranges as were the measured capacitance values. The readings from the DMMs were very near what the power source was set at. However, the DMM readings of the amplitude from the function generator did not as closely agree with the other methods of measurement. The DMMs were consistent with the other measurements when measuring the frequency.
+
 
