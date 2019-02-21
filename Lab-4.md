@@ -80,5 +80,5 @@ Q2: Once the Op-Amps reached their saturation point, the output voltage plateaue
 
 Q3: It was found that the LM741 were fairly symmetrical. As it can be seen in the first circuit, all of the output voltages were relatively close to the input voltage value in magnitude. 
 
-Q4: The integrating and differentiating circuits did perform the mathematical operations as expected. For example, the differentiating circuit produced a cosine wave when a sine voltage wave was generated. Additionally, the integrating circuit produced a rectangular voltage output wave when a triangular input voltage was generated. ***i might have these mixed up, not sure***
+Q4: The integrating and differentiating circuits did perform the mathematical operations as expected. For example, the differentiating circuit produced a cosine wave when a sine voltage wave was generated. Additionally, the integrating circuit produced a triangular voltage output wave when a rectangular input voltage wave was generated.
 
