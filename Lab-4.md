@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller, Katelyn Rice, and Rachel Rohrer
 # Summary
-The goal of this lab was to examine the limitations of an Op Amp given three different gains. To achieve the varied gains, three different circuits were built. For each circuit, eight input voltages were recorded, the resulting output voltages were recorded, and the expected output voltage was calculated. After collecting all the readings, it was clear that the Op Amp reaches a voltage at which it can not amplify the input signal more and the output voltage plateaus.
+The goal of this lab was to examine the limitations of an Op Amp given three different gains. To achieve the varied gains, three different circuits were built. For each circuit, eight input voltages were recorded, the resulting output voltages were recorded, and the expected output voltages were calculated. After collecting all the readings, it was clear that the Op Amp reaches a voltage at which it can not amplify the input signal more and the output voltage plateaus.
 
 # Materials
 * Resistors
@@ -44,19 +44,34 @@ For each of the constructed circuits, the voltage provider was sent to 15 V. Aft
 
 # Test Results
 ### Circuit 1, Unity Gain:
-The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. The measured output values were relatively close to the expected values.  The data is shown here:
+The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. The measured output values were relatively close to the expected values.  The results can be seen below:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Results.png)
 
+A graph of the results is shown below:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Graph.png)
+
+
 ### Circuit 2, Moderate Gain:
-The second circuit produced an output voltage greater than in magnitude of the input and of the opposite sign. It was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
+The second circuit produced an output voltage greater in magnitude than the input and of the opposite sign. It was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
 
+A graph of the results is shown below:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Graph.png)
+
+
 ### Circuit 3, High Gain:
-The third circuit produced an output voltage greater than in magnitude of the input and of the opposite sign. Similarly to the second circuit, it was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
+The third circuit behaved similarly to the second circuit but magnified the voltage more so than the second circuit did. Similarly to the second circuit, it was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
+
+A graph of the results is shown below:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Graph.png)
+
 
 # Discussion
 Q1: The first circuit performed exactly as expected because the saturation point was never reached; therefore all of the measured output voltages were relatively close to the expected values. This was not true for the second and third circuits because in both cases, the saturation point was reached and the output voltage reached a plateau past this point. 
