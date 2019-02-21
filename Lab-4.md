@@ -37,22 +37,22 @@ In order to ensure all calculations were done with correct values, the actual re
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Actual%20Resistances.png)
 
-### Circuit 1, Unity Gain:
-The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. After building the circuit, the power generator was set to 15 V and the potentiometer was wound to change the input voltage. One Fluke measured the input and the other Fluke measured the output. Both voltages were recorded as well as the calculated output voltage. The data is shown here:
-
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Results.png)
-
-The expected output voltage was calculated by multiplying the input voltage by gain of the Op-Amp which is the ratio of the resistors.
-### Circuit 2, Moderate Gain:
-
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
+### Comparing Vi and Vo:
+For each of the constructed circuits, the voltage provider was sent to 15 V. After each circuit was built, a multimeter was attached to the resistor connecting the potentiometer and the Op-Amp. This multimeter measured the voltage entering the Op-Amp. A second multimeter was attached to a free wire leaving the Op-Amp and measured the voltage output. Both voltages were recorded for 8 separate measurements for each of the 3 circuits. Additionally, the expected output voltage was calculated by multiplying the input voltage by gain of the Op-Amp which is the ratio of the resistors for that particular Op-Amp circuit.
 
 ### Circuit 3, High Gain:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
 
 # Test Results
-:-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: :-1: 
+### Circuit 1, Unity Gain:
+The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. Both voltages were recorded as well as the calculated output voltage. The data is shown here:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Results.png)
+
+### Circuit 2, Moderate Gain:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
 
 # Discussion
 We got that :1st_place_medal: 
