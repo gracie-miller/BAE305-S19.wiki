@@ -20,11 +20,11 @@ The goal of this lab was to examine the limitations of an Op Amp given three dif
 * JAMECO Breadboard JE27
 
 # Assembly Procedures
-1. Using the Op Amp, one 10 kΩ resistor, two 68 kΩ resistors, and the __*potentiometer*__, build a circuit as shown
+1. Using the Op Amp, one 10 kΩ resistor, two 68 kΩ resistors, and the 10 kΩ potentiometer, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%201.JPG)
-2. Using the Op Amp, one 10 kΩ, one 150 kΩ, one 8.2 kΩ, one 330 kΩ resistor, and the __*potentiometer*__, build a circuit as shown
+2. Using the Op Amp, one 10 kΩ, one 150 kΩ, one 8.2 kΩ, one 330 kΩ resistor, and the 10 kΩ potentiometer, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%202.JPG)
-3. Using the Op Amp, one 270 kΩ, two 1kΩ, one 1.5MΩ, and the __*potentiometer*__, build a circuit as shown
+3. Using the Op Amp, one 270 kΩ, two 1kΩ, one 1.5MΩ, and the 1 kΩ potentiometer, build a circuit as shown
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%204%20circ%203.JPG)
 
 # Test Equipment
