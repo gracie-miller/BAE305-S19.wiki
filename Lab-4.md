@@ -40,20 +40,30 @@ In order to ensure all calculations were done with correct values, the actual re
 ### Comparing Vi and Vo:
 For each of the constructed circuits, the voltage provider was sent to 15 V. After each circuit was built, a multimeter was attached to the resistor connecting the potentiometer and the Op-Amp. This multimeter measured the voltage entering the Op-Amp. A second multimeter was attached to a free wire leaving the Op-Amp and measured the voltage output. Both voltages were recorded for 8 separate measurements for each of the 3 circuits. Additionally, the expected output voltage was calculated by multiplying the input voltage by gain of the Op-Amp which is the ratio of the resistors for that particular Op-Amp circuit.
 
-### Circuit 3, High Gain:
 
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
 
 # Test Results
 ### Circuit 1, Unity Gain:
-The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. Both voltages were recorded as well as the calculated output voltage. The data is shown here:
+The first circuit produces an output voltage of equal magnitude of the input but of the opposite sign. The measured output values were relatively close to the expected values.  The data is shown here:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Results.png)
 
 ### Circuit 2, Moderate Gain:
+The second circuit produced an output voltage greater than in magnitude of the input and of the opposite sign. It was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
 
+### Circuit 3, High Gain:
+The third circuit produced an output voltage greater than in magnitude of the input and of the opposite sign. Similarly to the second circuit, it was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
+
 # Discussion
-We got that :1st_place_medal: 
+Q1: The first circuit performed exactly as expected because the saturation point was never reached; therefore all of the measured output voltages were relatively close to the expected values. This was not true for the second and third circuits because in both cases, the saturation point was reached and the output voltage reached a plateau past this point. 
+
+Q2: Once the Op-Amps reached their saturation point, the output voltage plateaued. The saturation point lowered as the gain increased???
+
+Q3: It was found that the LM741 were fairly symmetrical. As it can be seen in the first circuit, all of the output voltages were relatively close to the input voltage value in magnitude. 
+
+Q4: The integrating and differentiating circuits did perform the mathematical operations as expected. For example, the differentiating circuit produced a cosine wave when a sine voltage wave was generated. Additionally, the integrating circuit produced a rectangular voltage output wave when a triangular input voltage was generated. ***i might have these mixed up, not sure***
 
