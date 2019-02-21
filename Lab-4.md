@@ -50,7 +50,7 @@ The first circuit produces an output voltage of equal magnitude of the input but
 
 A graph of the results is shown below:
 
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Graph.png)
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%201%20Graph%20Labeled.png)
 
 
 ### Circuit 2, Moderate Gain:
@@ -60,7 +60,7 @@ The second circuit produced an output voltage greater in magnitude than the inpu
 
 A graph of the results is shown below:
 
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Graph.png)
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Graph%20Labeled.png)
 
 
 ### Circuit 3, High Gain:
@@ -70,7 +70,7 @@ The third circuit behaved similarly to the second circuit but magnified the volt
 
 A graph of the results is shown below:
 
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Graph.png)
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Graph%20Labeled.png)
 
 
 # Discussion
