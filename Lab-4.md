@@ -54,7 +54,7 @@ A graph of the results is shown below:
 
 
 ### Circuit 2, Moderate Gain:
-The second circuit produced an output voltage greater in magnitude than the input and of the opposite sign. It was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
+The second circuit produced an output voltage greater in magnitude than the input and of the opposite sign. It was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%202%20Results.png)
 
@@ -64,7 +64,7 @@ A graph of the results is shown below:
 
 
 ### Circuit 3, High Gain:
-The third circuit behaved similarly to the second circuit but magnified the voltage more so than the second circuit did. Similarly to the second circuit, it was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp??? had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
+The third circuit behaved similarly to the second circuit but magnified the voltage more so than the second circuit did. Similarly to the second circuit, it was found that not all of the measured output values were as closely related to the expected output values because the Op-Amp had reached its saturation point and could not produce as high of an output as would be mathematically expected. The results can be seen below: 
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%204%20Circuit%203%20Results.png)
 
@@ -76,7 +76,7 @@ A graph of the results is shown below:
 # Discussion
 Q1: The first circuit performed exactly as expected because the saturation point was never reached; therefore all of the measured output voltages were relatively close to the expected values. This was not true for the second and third circuits because in both cases, the saturation point was reached and the output voltage reached a plateau past this point. 
 
-Q2: Once the Op-Amps reached their saturation point, the output voltage plateaued. The saturation point lowered as the gain increased???
+Q2: As the close-loop gain increased, the saturation point of the Op-Amp decreased. Once the Op-Amps reached their saturation point, the output voltage eventually plateaued, and the measured voltages were much lowered than the expected voltages after this point. 
 
 Q3: It was found that the LM741 were fairly symmetrical. As it can be seen in the first circuit, all of the output voltages were relatively close to the input voltage value in magnitude. 
 
