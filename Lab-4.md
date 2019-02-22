@@ -76,7 +76,7 @@ A graph of the results is shown below:
 # Discussion
 Q1: The first circuit performed exactly as expected because the saturation point was never reached; therefore all of the measured output voltages were relatively close to the expected values. This was not true for the second and third circuits because in both cases, the saturation point was reached and the output voltage reached a plateau past this point. 
 
-Q2: As the close-loop gain increased, the saturation point of the Op-Amp decreased. Once the Op-Amps reached their saturation point, the output voltage eventually plateaued, and the measured voltages were much lowered than the expected voltages after this point. 
+Q2: Op-Amp circuits reach their saturation points when their output voltage nears the voltage of the power supply. Since high gain circuits produce higher output voltages than moderate gain circuits with the same input, the high gain circuits reach saturation faster. Since the gain of the Unity Gain circuit is one, it takes the highest input voltage of the three for the Op-Amp of this circuit to reach saturation.
 
 Q3: It was found that the LM741 were fairly symmetrical. As it can be seen in the first circuit, all of the output voltages were relatively close to the input voltage value in magnitude. 
 
