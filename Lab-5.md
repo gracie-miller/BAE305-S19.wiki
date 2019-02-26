@@ -63,7 +63,14 @@ The circuit looked like this:
 * Arduino
 
 # Test Procedures
+### Blink
+The Blink circuit was built and connected to the laptop. The Blink built in example was opened and run. The Blink code is shown below:
 
+![](https://github.com/gracie-miller/BAE305-S19/tree/master/Blink)
+
+### AnalogReadSerial
+### DigitalReadSerial
+### AnalogInOutSerial
 
 # Discussion
 
