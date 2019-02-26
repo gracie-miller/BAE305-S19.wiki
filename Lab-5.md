@@ -60,7 +60,8 @@ The AnalogReadSerial example circuit was built following this schematic:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial%20Schematic.png)
 
-Analog Read Serial. (2015, July 28). Retrieved from: https://www.arduino.cc/en/Tutorial/AnalogReadSerial
+Analog Read Serial. (2015, July 28). Retrieved from: 
+         https://www.arduino.cc/en/Tutorial/AnalogReadSerial
 
 The circuit looked like this:
 
@@ -100,6 +101,8 @@ The DigitalReadSerial example circuit was built following this schematic:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20DigitalReadSerial%20Schematic.png)
 
+Digital Read Serial. (2015, July 28). Retrieved from: https://www.arduino.cc/en/Tutorial/DigitalReadSerial 
+
 The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20BigitalReadSerial.JPG)
@@ -111,29 +114,7 @@ The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20DigitalReadSerial%20LED.JPG)
 
-### AnalogInOutSerial:
-The Blink example circuit was built following this schematic:
-
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial%20Schematic.png)
-
-The circuit looked like this:
-
-![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial.JPG)
-
-
-# Test Equipment
-* Laptop Computer
-* Arduino
-
-# Test Procedures
-### Blink
-
-
-### AnalogReadSerial
-
-
-### DigitalReadSerial
-The DigitalReadSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The DigitalReadSerial code is shown below:
+After the DigitalReadSerial circuit was built, it was connected to the laptop. First, the DigitalReadSerial built in example was opened and run while operating the switch. Later, when the LED was added, the code was altered such that when the switch was pushed down the LED turned on, and when the switch was not pushed down, the LED was off. The modified DigitalReadSerial code is shown below:
 ```
 /*
   DigitalReadSerial
@@ -168,9 +149,18 @@ void loop() {
         // delay in between reads for stability
 }
 ```
+### AnalogInOutSerial:
+The Blink example circuit was built following this schematic:
 
-### AnalogInOutSerial
-The AnalogInOutSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The AnalogInOutSerial code is shown below:
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial%20Schematic.png)
+
+Analog In, Out Serial. (2015, July 28). Retrieved from: https://www.arduino.cc/en/Tutorial/AnalogInOutSerial
+
+The circuit looked like this:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial.JPG)
+
+After the AnalogInOutSerial circuit was built, it was connected to the laptop. The AnalogInOutSerial built in example was opened and run. The AnalogInOutSerial code is shown below:
 ```
 /*
   Analog input, analog output, serial output
@@ -222,7 +212,13 @@ void loop() {
 }
 ```
 
-# Discussion
+# Test Equipment
+* Laptop Computer
+* Arduino
 
-*How does he want us to cite the schematics?*
-*** I think we should put the citations under the schematics. im working on them now. ***
+# Test Procedures
+Because this lab serviced as a way familiarize ourselves with using Arduino and its components, there were very few test procedures to be conducted. For each of the circuits built, the accompanying code was run in order to ensure that both the circuit was set up and that the code was written correctly. 
+
+
+# Discussion
+The code for each of circuits built was composed of declarations, setup, and the loop. The declarations initializes the input and output pins and gives names to specific pins. The setup section of the code initializes communication rates and can also named specific pins. The loop runs a continuous set of functions until it is told to stop otherwise. Each of these sections of code are modified to fit both a specific project and circuit. 
