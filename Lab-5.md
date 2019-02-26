@@ -6,6 +6,10 @@ The goal of this lab was to familiarize Arduino software
 # Materials
 * Breadboard
 * Wires
+* LED
+* 220 Ω Resistor
+* 10 kΩ Resistor
+* Button
 * 
 
 # Assembly Procedures
@@ -13,7 +17,7 @@ The goal of this lab was to familiarize Arduino software
 
 # Test Equipment
 * Laptop Computer
-*     
+* Arduino
 Fluke 87 True RMS Multimeter
     MY 69 Multimeter
     Global Specialties 1301A Power Supply
