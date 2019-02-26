@@ -95,8 +95,125 @@ void loop() {
 ```
 
 ### AnalogReadSerial
+The AnalogReadSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The AnalogReadSerial code is shown below:
+```
+/*
+  AnalogReadSerial
+  Reads an analog input on pin 0, prints the result to the serial monitor.
+  Graphical representation is available using serial plotter (Tools > Serial Plotter menu)
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+  This example code is in the public domain.
+*/
+
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  float sensorValue = analogRead(A0)* (5.0/1024.0);
+  float sensorValue1 = analogRead(A1)* (5.0/1024.0);
+  // print out the value you read:
+  Serial.print(sensorValue);
+  Serial.println(" V");
+  Serial.print(sensorValue1);
+    Serial.println(" V");
+  delay(1000);        // delay in between reads for stability
+}
+```
+
 ### DigitalReadSerial
+The DigitalReadSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The DigitalReadSerial code is shown below:
+```
+/*
+  DigitalReadSerial
+ Reads a digital input on pin 2, prints the result to the serial monitor
+ This example code is in the public domain.
+ */
+
+// digital pin 2 has a pushbutton attached to it. Give it a name:
+int pushButton = 2;
+int LED = 9;
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+  // make the pushbutton's pin an input:
+  pinMode(pushButton, INPUT);
+  pinMode(LED, OUTPUT);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input pin:
+  int buttonState = digitalRead(pushButton);
+  // print out the state of the button:
+  Serial.println(buttonState);
+  if (buttonState == HIGH) {
+    digitalWrite(LED, HIGH);
+  }
+  else {
+    digitalWrite(LED, LOW);
+  }
+        // delay in between reads for stability
+}
+```
+
 ### AnalogInOutSerial
+The AnalogInOutSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The AnalogInOutSerial code is shown below:
+```
+/*
+  Analog input, analog output, serial output
+ Reads an analog input pin, maps the result to a range from 0 to 255
+ and uses the result to set the pulsewidth modulation (PWM) of an output pin.
+ Also prints the results to the serial monitor.
+ The circuit:
+ * potentiometer connected to analog pin 0.
+   Center pin of the potentiometer goes to the analog pin.
+   side pins of the potentiometer go to +5V and ground
+ * LED connected from digital pin 9 to ground
+ created 29 Dec. 2008
+ modified 9 Apr 2012
+ by Tom Igoe
+ This example code is in the public domain.
+ */
+
+// These constants won't change.  They're used to give names
+// to the pins used:
+const int analogInPin = A0;  // Analog input pin that the potentiometer is attached to
+const int analogOutPin = 9; // Analog output pin that the LED is attached to
+
+int sensorValue = 0;        // value read from the pot
+int outputValue = 0;        // value output to the PWM (analog out)
+
+void setup() {
+  // initialize serial communications at 9600 bps:
+  Serial.begin(9600);
+}
+
+void loop() {
+  // read the analog in value:
+  sensorValue = analogRead(analogInPin);
+  // map it to the range of the analog out:
+  outputValue = map(sensorValue, 0, 1023, 0, 255);
+  // change the analog out value:
+  analogWrite(analogOutPin, outputValue);
+
+  // print the results to the serial monitor:
+  Serial.print("sensor = ");
+  Serial.print(sensorValue);
+  Serial.print("\t output = ");
+  Serial.println(outputValue);
+
+  // wait 2 milliseconds before the next loop
+  // for the analog-to-digital converter to settle
+  // after the last reading:
+
+}
+```
 
 # Discussion
 
