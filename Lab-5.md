@@ -1,20 +1,20 @@
 # Lab 1 - Well-Equipped
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
-
-
+The goal of this lab was to familiarize Arduino software 
 
 # Materials
-
-
+* Breadboard
+* Wires
+* 
 
 # Assembly Procedures
 
 
-
 # Test Equipment
-
-    Fluke 87 True RMS Multimeter
+* Laptop Computer
+*     
+Fluke 87 True RMS Multimeter
     MY 69 Multimeter
     Global Specialties 1301A Power Supply
     Global Specialties 200kHz Function Generator 2001A
@@ -24,6 +24,4 @@
 # Test Procedures
 
 
-
 # Discussion
-
