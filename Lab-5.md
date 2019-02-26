@@ -13,6 +13,13 @@ The goal of this lab was to familiarize Arduino software
 * 
 
 # Assembly Procedures
+### Blink
+
+### AnalogReadSerial
+
+### DigitalReadSerial
+
+### AnalogInOutSerial
 
 
 # Test Equipment
