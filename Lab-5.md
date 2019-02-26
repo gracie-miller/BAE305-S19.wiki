@@ -59,7 +59,8 @@ The AnalogReadSerial example circuit was built following this schematic:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial%20Schematic.png)
 
-Analog Read Serial. (2015, July 28). Retrieved from:	https://www.arduino.cc/en/Tutorial/AnalogReadSerial
+Analog Read Serial. (2015, July 28). Retrieved from: https://www.arduino.cc/en/Tutorial/AnalogReadSerial
+
 The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial2.JPG)
