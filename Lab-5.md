@@ -24,31 +24,33 @@ The circuit looked like this:
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20blink.JPG)
 
 ### AnalogReadSerial:
-The Blink example circuit was built following this schematic:
+The AnalogReadSerial example circuit was built following this schematic:
 
-
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial%20Schematic.png)
 
 The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial2.JPG)
 
 ### DigitalReadSerial:
-The Blink example circuit was built following this schematic:
+The DigitalReadSerial example circuit was built following this schematic:
 
-
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20DigitalReadSerial%20Schematic.png)
 
 The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20BigitalReadSerial.JPG)
 
 Modified:
+In the same circuit as above, the resistor was replaced with an LED
+The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20DigitalReadSerial%20LED.JPG)
 
 ### AnalogInOutSerial:
 The Blink example circuit was built following this schematic:
 
-
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial%20Schematic.png)
 
 The circuit looked like this:
 
