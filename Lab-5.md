@@ -59,10 +59,40 @@ The AnalogReadSerial example circuit was built following this schematic:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial%20Schematic.png)
 
+Analog Read Serial. (2015, July 28). Retrieved from:	https://www.arduino.cc/en/Tutorial/AnalogReadSerial
 The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial2.JPG)
 
+After the AnalogReadSerial circuit was built, it was connected to the laptop. The AnalogReadSerial built in example was opened and run. The AnalogReadSerial code is shown below:
+```
+/*
+  AnalogReadSerial
+  Reads an analog input on pin 0, prints the result to the serial monitor.
+  Graphical representation is available using serial plotter (Tools > Serial Plotter menu)
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+  This example code is in the public domain.
+*/
+
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  float sensorValue = analogRead(A0)* (5.0/1024.0);
+  float sensorValue1 = analogRead(A1)* (5.0/1024.0);
+  // print out the value you read:
+  Serial.print(sensorValue);
+  Serial.println(" V");
+  Serial.print(sensorValue1);
+    Serial.println(" V");
+  delay(1000);        // delay in between reads for stability
+}
+```
 ### DigitalReadSerial:
 The DigitalReadSerial example circuit was built following this schematic:
 
@@ -98,35 +128,7 @@ The circuit looked like this:
 
 
 ### AnalogReadSerial
-The AnalogReadSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The AnalogReadSerial code is shown below:
-```
-/*
-  AnalogReadSerial
-  Reads an analog input on pin 0, prints the result to the serial monitor.
-  Graphical representation is available using serial plotter (Tools > Serial Plotter menu)
-  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
-  This example code is in the public domain.
-*/
 
-// the setup routine runs once when you press reset:
-void setup() {
-  // initialize serial communication at 9600 bits per second:
-  Serial.begin(9600);
-}
-
-// the loop routine runs over and over again forever:
-void loop() {
-  // read the input on analog pin 0:
-  float sensorValue = analogRead(A0)* (5.0/1024.0);
-  float sensorValue1 = analogRead(A1)* (5.0/1024.0);
-  // print out the value you read:
-  Serial.print(sensorValue);
-  Serial.println(" V");
-  Serial.print(sensorValue1);
-    Serial.println(" V");
-  delay(1000);        // delay in between reads for stability
-}
-```
 
 ### DigitalReadSerial
 The DigitalReadSerial circuit was built and connected to the laptop. The Blink built in example was opened and run. The DigitalReadSerial code is shown below:
