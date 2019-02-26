@@ -19,11 +19,12 @@ The Blink example circuit was built following this schematic:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20blink%20Schematic.png)
 
+Blink. (2015, July 28). Retrieved from: https://www.arduino.cc/en/Tutorial/Blink
+
 The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20blink.JPG)
 
-Blink. (2015, July 28). Retrieved from: https://www.arduino.cc/en/Tutorial/Blink
 
 After the circuit was built, it was connected to the laptop. The Blink built in example was opened and run. The Blink code did not require any alterations in order to perform correctly with the circuit that was built. The code is shown below:
 ```
