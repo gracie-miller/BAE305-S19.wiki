@@ -1,4 +1,4 @@
-# Lab 1 - Well-Equipped
+# Lab 5 - Microcontrollers
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
 The goal of this lab was to familiarize Arduino software 
@@ -26,6 +26,7 @@ The goal of this lab was to familiarize Arduino software
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20BigitalReadSerial.JPG)
 
 Modified:
+
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20DigitalReadSerial%20LED.JPG)
 
 ### AnalogInOutSerial:
