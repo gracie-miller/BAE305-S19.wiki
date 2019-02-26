@@ -218,3 +218,4 @@ void loop() {
 # Discussion
 
 *How does he want us to cite the schematics?*
+*** I think we should put the citations under the schematics. im working on them now. ***
