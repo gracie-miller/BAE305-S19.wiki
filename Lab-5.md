@@ -10,18 +10,34 @@ The goal of this lab was to become familiar with using Arduino and aaaaaaaaaaaaa
 * 220 Ω Resistor
 * 10 kΩ Resistor
 * Button
-* 
+* Potentiometer
 
 # Assembly Procedures
+There were five different circuits built for the four Arduino built in examples.
 ### Blink:
+The Blink example circuit was built following this schematic:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20blink%20Schematic.png)
+
+The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20blink.JPG)
 
 ### AnalogReadSerial:
+The Blink example circuit was built following this schematic:
+
+
+
+The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial2.JPG)
 
 ### DigitalReadSerial:
+The Blink example circuit was built following this schematic:
+
+
+
+The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20BigitalReadSerial.JPG)
 
@@ -30,6 +46,11 @@ Modified:
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20DigitalReadSerial%20LED.JPG)
 
 ### AnalogInOutSerial:
+The Blink example circuit was built following this schematic:
+
+
+
+The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial.JPG)
 
