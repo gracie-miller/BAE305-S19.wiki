@@ -66,3 +66,5 @@ The circuit looked like this:
 
 
 # Discussion
+
+*How does he want us to cite the schematics?*
