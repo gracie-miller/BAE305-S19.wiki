@@ -41,7 +41,8 @@ The circuit looked like this:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20BigitalReadSerial.JPG)
 
-Modified:
+**Modified:**
+
 In the same circuit as above, the resistor was replaced with an LED
 The circuit looked like this:
 
