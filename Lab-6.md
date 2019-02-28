@@ -20,8 +20,11 @@
 
 # Test Procedures
 
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%206%20Test%20Procedures.jpg)
 
 # Test Results
 
 
 # Discussion
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%206%20Discussion.jpg)
