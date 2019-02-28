@@ -1,4 +1,4 @@
-# Lab 1 - Well-Equipped
+# Lab 6 - Simple Robot Sensing and Movement
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
