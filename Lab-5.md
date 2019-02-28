@@ -221,6 +221,10 @@ Because this lab serviced as a way familiarize ourselves with using Arduino and 
 
 
 # Discussion
-The code for each of circuits built was composed of declarations, setup, and the loop. The declarations initialize the input and output pins and gives names to specific pins. The setup section of the code initializes communication rates and can also named specific pins. The loop runs a continuous set of specified functions for forever. Each of these sections of code are modified to fit both a specific project and circuit. 
+The code for each of circuits built was composed of declarations, setup, and the loop. The declarations initialize the input and output pins and gives names to specific pins. The setup section of the code initializes communication rates and can also named specific pins. The loop runs a continuous set of specified functions for forever. Each of these sections of code are modified to fit both a specific project and circuit.
+
+The Blink program was connected to a simple circuit of just the LED and resistor in series. The circuit was connected to pin13 on the Arduino, so in the code, pin13 was set as the output. This was done in the `void setup` section so that it only had to be done once. In the `void loop` portion of the code,the `digitalWrite` commands alternated between passing high voltage (~5V) and low voltage (~0V) through the circuit, holding each setting for one second. The LED was on during periods of high voltage and off otherwise.
+
+
 
 One issue that we encountered during this lab was the organization of the circuit. We built all of the circuits without deconstructing any of the circuits, so we had multiple circuits running off the Arduino at the same time. This got to be a little confusing towards the end of the lab. If we were to repeat this lab, we would have built deconstructed each circuit before assembling the next one. 
