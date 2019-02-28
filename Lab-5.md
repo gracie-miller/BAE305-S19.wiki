@@ -150,7 +150,7 @@ void loop() {
 }
 ```
 ### AnalogInOutSerial:
-The Blink example circuit was built following this schematic:
+The AnalogInOutSerial example circuit was built following this schematic:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogInOutSerial%20Schematic.png)
 
