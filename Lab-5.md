@@ -175,6 +175,9 @@ The Blink program operated a simple circuit of just the LED and resistor in seri
 
 The AnalogReadSerial program was used to read the resistance of a potentiometer. The `float` commands converted the 0-1024 analog scale of the potentiometers to a voltage reading between 0 and 5V. It also established a variable to represent the two potentiometers and which of the two analog pins each was connected to. `Serial.print` would display the readings from the potentiometers onto a scrolling window.
 
-The DigitalReadSerial program was used as it is in the example program list and also with a small modification.
+The DigitalReadSerial program was used as it is in the example program list and also with a small modification. The `int` function preceeding `void setup` is just establishing that the button is connected to digital pin2. The `int` function within `void loop` assigns the variable *buttonState* to be the position of the button when read from the pin. Finally, `Serial.print` displays the state of the button, a "1" if pressed and a "0" if not.
+The modified version replaces the display to show the state of the button with an LED. An if else statement was used. The `if` statement followed by the `digitalWrite` sends 5V through the circuit when the button is pressed. The `else` statement sends 0V through the circuit when the `if` statement is not satisfied, so when the button is not pressed.
+
+
 
 One issue that we encountered during this lab was the organization of the circuit. We built all of the circuits without deconstructing any of the circuits, so we had multiple circuits running off the Arduino at the same time. This got to be a little confusing towards the end of the lab. If we were to repeat this lab, we would have built deconstructed each circuit before assembling the next one. 
