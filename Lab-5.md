@@ -51,7 +51,7 @@ A second potentiometer was added to the circuit instead of just one, as is in th
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2005%20AnalogReadSerial2.JPG)
 
-After the AnalogReadSerial circuit was built, it was connected to the laptop. The AnalogReadSerial built in example was opened and run. The AnalogReadSerial code is shown below:
+After the AnalogReadSerial circuit was built, it was connected to the laptop. The AnalogReadSerial built in to fit the new circuit. The modified AnalogReadSerial code is shown below:
 ```
 void setup() {
   Serial.begin(9600);
@@ -169,7 +169,7 @@ Because this lab serviced as a way familiarize ourselves with using Arduino and 
 
 
 # Discussion
-The code for each of circuits built was composed of declarations, setup, and the loop. The declarations initialize the input and output pins and gives names to specific pins. The setup section of the code initializes communication rates and can also named specific pins. The loop runs a continuous set of specified functions for forever. Each of these sections of code are modified to fit both a specific project and circuit.
+The code for each of circuits built was composed of declarations, setup, and the loop. The declarations initialize the input and output pins and gives names to specific pins. The setup section of the code initializes communication rates and can also name specific pins. The loop runs a continuous set of specified functions for forever. Each of these sections of code are modified to fit both a specific project and circuit.
 
 The Blink program operated a simple circuit of just the LED and resistor in series. The circuit was connected to pin13 on the Arduino, so in the code, pin13 was set as the output. This was done in the `void setup` section so that it only had to be done once. In the `void loop` portion of the code,the `digitalWrite` commands alternated between passing high voltage (~5V) and low voltage (~0V) through the circuit, holding each setting for one second. The LED was on during periods of high voltage and off otherwise.
 
@@ -178,6 +178,6 @@ The AnalogReadSerial program was used to read the resistance of a potentiometer.
 The DigitalReadSerial program was used as it is in the example program list and also with a small modification. The `int` function preceeding `void setup` is just establishing that the button is connected to digital pin2. The `int` function within `void loop` assigns the variable *buttonState* to be the position of the button when read from the pin. Finally, `Serial.print` displays the state of the button, a "1" if pressed and a "0" if not.
 The modified version replaces the display to show the state of the button with an LED. An if else statement was used. The `if` statement followed by the `digitalWrite` sends 5V through the circuit when the button is pressed. The `else` statement sends 0V through the circuit when the `if` statement is not satisfied, so when the button is not pressed.
 
-The AnalogInOutSerial program _**I DON'T REMEMBER WHAT THIS ONE EVEN DID AAAAA**_
+The AnalogInOutSerial program read the input pin of the potentiometer and controlled the brightness of the LED in the circuit based on the voltage passing through the potentiometer. Additionally, the `Serial.print` displayed the of both the potentiometer and the LED.
 
 One issue that we encountered during this lab was the organization of the circuit. We built all of the circuits without deconstructing any of the circuits, so we had multiple circuits running off the Arduino at the same time. This got to be a little confusing towards the end of the lab. If we were to repeat this lab, we would have built deconstructed each circuit before assembling the next one. 
