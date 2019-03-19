@@ -1,4 +1,4 @@
-# Lab 6 - "Simple" Robot Sensing and Movement
+# Lab 7 - Line Follower
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
