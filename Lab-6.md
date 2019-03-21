@@ -248,5 +248,10 @@ The time the robot took at a high voltage was 9 seconds.
 
 # Discussion
 
-All of the tasks we programmed the robot to do required trial and error and continual calibration. Our two motors moved at slightly different speeds, so we had to route a different voltage to each in order for the robot to move in a straight line.
-For the travel in a square task, our challenge was to determine an appropriate delay for the portion of the loop where voltage is only going to one motor. Too long and the robot would turn too far. Too short and the robot would not turn far enough.
+All of the tasks we programmed the robot to do required trial and error and continual calibration. Our two motors moved at slightly different speeds, so we had to route a different voltage to each in order for the robot to move in a straight line. This was especially prevalent during the **Move Forward 10 Feet, Then Reverse 10 Feet**. The motors behaved differently from one another going forward, and varied even more going in reverse. Our car often veered off when going backwards.
+
+For the **Travel in a Square Task**, our challenge was to determine an appropriate delay for the portion of the loop where voltage is only going to one motor. Too long and the robot would turn too far. Too short and the robot would not turn far enough.
+
+The **Stop at the Tape** task was a challenge in find the right threshold.
+
+Given more time, we would have continued to calibrate our code. Not only did we have to account for motor variance, but the robot behaved differently as the battery began to die. With more time, we could have run more tests and found the voltages and delay times that were just right.
