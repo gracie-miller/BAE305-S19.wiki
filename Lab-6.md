@@ -20,7 +20,7 @@
 Assemble the car as specified in [Lab 02](https://github.com/jordelano/BAE-305-Labs/wiki/BAE-305-Spring-2019-Lab-2). 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%206%20Test%20Procedures.jpg)
 
-After assembling the car, write code which displays an "X" next to the voltage if the sensor is over tape and displays an "O" if it is NO over tape. The code for this task can be seen below:
+After assembling the car, write code which prints an "X" next to the voltage if the sensor is over tape and displays an "O" if it is not over tape. The code for this task can be seen below:
 
 ```
 float threshold = 3.0;
@@ -208,7 +208,10 @@ void loop() {
 ```
 
 # Test Equipment
-* Stopwatch 
+* Stopwatch
+* Black tape
+* USB
+* Laptop
 
 # Test Procedures
 Before driving the car, tests should be performed to ensure that both the line sensors work correctly and respond to light. In order to do this, measure and record the voltage signal produced by the line sensors in response to ambient lighting and being covered. After these values have been measured and recorded, measure and record the voltage signal produced when each of the sensors is over black tape and over white tile. The code to record the voltage signal can be seen below: 
@@ -235,8 +238,16 @@ delay(10);
 ```
 
 # Test Results
-
+### Thresholds
+The thresholds we found for the light sensors were readings of around 3.4 for when the sensors were over the tile and around 3.6 for when the sensors were over tape.
+### Travel Times
+The time for the robot to travel 10 feet at a low voltage was 18 seconds.
+The time for the robot took to travel the 10 feet at a medium voltage was 12 seconds. This was the voltage we used during the robot's tasks.
+The time the robot took at a high voltage was 9 seconds.
 
 # Discussion
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%206%20Discussion.jpg)
+
+All of the tasks we programmed the robot to do required trial and error and continual calibration. Our two motors moved at slightly different speeds, so we had to route a different voltage to each in order for the robot to move in a straight line.
+For the travel in a square task, our challenge was to determine an appropriate delay for the portion of the loop where voltage is only going to one motor. Too long and the robot would turn too far. Too short and the robot would not turn far enough.
