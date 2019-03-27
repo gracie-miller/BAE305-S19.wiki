@@ -31,8 +31,35 @@ Build Circuit 5 following the schematic below:
 
 # Test Procedures
 Before building any circuits, measure the resistance of each resistor using the Fluke and record the values. 
+After building Circuit 1, measure the voltage from each of the designated test points (indicated as T#) when the switch is on and when the switch is off. Then measure the voltage across the R1, the LED, and the switch. Using Ohm's law calculate the current through the LED.
+
+After building Circuit 2, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the switch is on and when the switch is off. Then measure the voltage across the R1 and R2, the LED, and the switch. Using Ohm's law calculate the current through the LED and R2 for when the switch is on and when the switch is off.
+
+After building Circuit 3, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the LED is just barely glowing. Then measure the voltage across the R1, R2, and the LED. Then repeat the process after increasing the brightness of the LED by adjusting the potentiometer slightly. Repeat this process again until 4 Midpoints as well as the voltage measurements for when the LED is at full brightness have been recorded. Using Ohm's law calculate the current through the LED, R2, and the Gain for when each the 6 measurement points. 
+
+After building Circuit 4, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the switch is on and when the switch is off. Then measure the voltage across the R1 and R2, the motor, and the switch. Using Ohm's law calculate the current through the motor and R2 for when the switch is on and when the switch is off.
+
+After building Circuit 5, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the fan is just barely turning. Then measure the voltage across the R1, R2, and the motor. Then repeat the process after increasing the fan speed by adjusting the potentiometer slightly. Repeat this process again until 4 Midpoints as well as the voltage measurements for when the fan is at full speed have been recorded. Using Ohm's law calculate the current through the motor, R2, and the Gain for when each the 6 measurement points.
 
 # Test Results
+***insert pictures of excel results for each circuit here.**
 
 
 # Discussion
+
+Q1: How  does  the  current through the button compare between circuits 1 and 2?
+        we didn't measure the current through the button in circuit 1 or circuit 2?????
+
+Q2: What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?
+      VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V. The measured voltage across the transistor is 75 times smaller than the maximum voltage drop. When the switch is off, VCE= 3.54V. This is much larger than the 1.2V maximum. 
+
+Q3?: In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages. We need this for both the LED and the motor.
+      I dont know what the input voltages are, or am I dumb?
+
+Q4: What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+     When the motor is on, VCE= 0.07V. This is a little larger than the VCE for the circuit with the LED. This may be because the motor requires more voltage???
+
+Q5:  How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+      There is 4.77 amps going through the motor. There was only 2.04 Amps going through the LED. If the switch was only just able to barely meet the current requirements of the LED, it could not support the motor without the transistor because there was a lot more current going through the motor than the LED. 
+
+Q6: How does the gain and saturation voltage vary between the circuit configurations?
