@@ -92,24 +92,35 @@ Circuit 5:
 # Discussion
 
 ### Regarding Circuit 2
-**Q1: How  does  the  current through the button compare between circuits 1 and 2?**
+**How  does  the  current through the button compare between circuits 1 and 2?**
 
 The current through the button was not calculated in either of these circuits.
 
-**Q2: What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
+**What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
      
-VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V. The measured voltage across the transistor is 75 times smaller than the maximum voltage drop. When the switch is off, VCE= 3.54V. This is much larger than the 1.2V maximum. 
+VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V and is much closer the the voltage across the switch when it is pressed. The measured voltage across the transistor is 75 times smaller than the maximum voltage drop. When the switch is off, VCE= 3.54V. This is much larger than the 1.2V maximum. 
 
-Q3?: In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages. We need this for both the LED and the motor.
+### Regarding Circuit 3
+**In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages. We need this for both the LED and the motor.**
      
- I dont know what the input voltages are, or am I dumb?
+I dont know what the input voltages are, or am I dumb?
+I don't understand either???
+   Like we didn't measure the voltage as we changed the potentiometer, we just spun it.
 
-Q4: What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+### Regarding Circuit 4
+**What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?**
      
-When the motor is on, VCE= 0.07V. This is a little larger than the VCE for the circuit with the LED. This may be because the motor requires more voltage???
+When the motor is on, VCE= 0.07V. This is 4.375 times larger than the VCE for the circuit with the LED. This may be because the motor requires more voltage to function than the LED does.
 
-Q5:  How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+**How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
      
- There is 4.77 amps going through the motor. There was only 2.04 Amps going through the LED. If the switch was only just able to barely meet the current requirements of the LED, it could not support the motor without the transistor because there was a lot more current going through the motor than the LED. 
+There is 4.77 amps going through the motor. There was only 2.04 Amps going through the LED. If the switch was only just barely able to meet the current requirements of the LED, it could not support the motor without the transistor because there was more than twice the current going through the motor than the LED. 
 
-Q6: How does the gain and saturation voltage vary between the circuit configurations?
+### Regarding Circuit 5
+**In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages.**
+
+????? I'm sorry, I don't know what the input voltages are about.
+
+### Regarding the Entire Lab
+**How does the gain and saturation voltage vary between the circuit configurations?**
+
