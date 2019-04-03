@@ -4,7 +4,7 @@
 # Summary
 The goal of this lab was to apply the programming skills gained during [Lab 6](https://github.com/gracie-miller/BAE305-S19/wiki/Lab-6) and make the robot complete a course. The course was U shaped and marked by black tape on the ground. Each tip of the U shape had a horizontal line of tape. The robot was to turn around when it reached the horizontal lines, and its task was to follow along the tape twice both ways.
 
-Challenges during this lab included finding the correct threshold to set the light sensors to, determining the most appropriate amount of time to set the wheels to turn so that they would not veer off course, and deciding how to write the code.
+Challenges during this lab included finding the correct threshold to set the light sensors to, determining the most appropriate amount of time to set the wheels to turn so that they would not veer off course during a turn, and deciding how to write the code.
 
 # Materials
 * The robot
