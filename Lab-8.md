@@ -50,7 +50,7 @@ For Circuit 6, disconnect the potentiometer from Circuit 5. The potentiometer wi
 Before building any circuits, measure the actual resistance of each resistor using the Fluke and record the values.
 
 ### Circuit 1
-Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the switch is on and when the switch is off. Then measure the voltage across R1, the LED, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law calculate the current through the LED in both cases.
+Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the switch is on and when the switch is off. Then measure the voltage across R1, the LED, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law, calculate the current through the LED in both cases.
 
 ### Circuit 2
 Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the switch is on and when the switch is off. Then measure the voltage across R1, the LED, R2, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law, calculate the current through the LED and R2 for both cases.
@@ -59,10 +59,10 @@ Measure the voltage from each of the designated test points *(indicated as T# in
 Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the LED is just barely glowing. Then measure the voltage across R1, R2, and the LED. Using Ohm's law, calculate the current through the LED and R2. Calculate the gain by dividing the current through the LED by the current through R2. Repeat this process after increasing the brightness of the LED by adjusting the potentiometer slightly. This process is to be repeated 5 times. One of the repeats should be when the LED is just at its brightest and the other four should be midpoints between this brightest setting and when the LED is just barely glowing.
 
 ### Circuit 4
-Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the switch is on and when the switch is off. Then measure the voltage across R1, R2, the motor, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law calculate the current through the motor and R2 for when the switch is on and when the switch is off.
+Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the switch is on and when the switch is off. Then measure the voltage across R1, R2, the motor, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law, calculate the current through the motor and R2 for when the switch is on and when the switch is off.
 
 ### Circuit 5
-Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the fan is just barely turning. Then measure the voltage across R1, R2, and the motor. Using Ohm's law calculate the current through the motor, R2. Calculate the gain by dividing the current through the motor by the current through R2. Repeat this process after increasing the speed of the fan by adjusting the potentiometer slightly. This process is to be repeated 5 times. One of the repeats should be when the fan is just at its fastest and the other four should be midpoints between this fastest setting and when the fan is just barely turning.
+Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the fan is just barely turning. Then measure the voltage across R1, R2, and the motor. Using Ohm's law, calculate the current through the motor and R2. Calculate the gain by dividing the current through the motor by the current through R2. Repeat this process after increasing the speed of the fan by adjusting the potentiometer slightly. This process is to be repeated 5 times. One of the repeats should be when the fan is just at its fastest and the other four should be midpoints between this fastest setting and when the fan is just barely turning.
 
 # Test Results
 Resistor Values:
