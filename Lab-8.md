@@ -80,7 +80,6 @@ Circuit 2:
 Circuit 3:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab08%20Pictures/Lab08%20C3%20Results.png)
-I think the graph should go here, and we could talk about the results more in the discussion?
 
 Circuit 4:
 
@@ -92,11 +91,11 @@ Circuit 5:
 
 # Discussion
 
-Q1: How  does  the  current through the button compare between circuits 1 and 2?
-       
- we didn't measure the current through the button in circuit 1 or circuit 2?????
+### Regarding Circuit 2
+**Q1: How  does  the  current through the button compare between circuits 1 and 2?**
+The current through the button was not calculated in either of these circuits.
 
-Q2: What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?
+**Q2: What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
      
  VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V. The measured voltage across the transistor is 75 times smaller than the maximum voltage drop. When the switch is off, VCE= 3.54V. This is much larger than the 1.2V maximum. 
 
