@@ -81,7 +81,6 @@ void loop() {
 
 }
 ```
-** should the description of the code go here or in the discussion?**
 
 # Test Equipment
  * Arduino IDE
@@ -94,6 +93,7 @@ In order to ensure that the car followed the line, the car needed to be calibrat
 Unfortunately, the robot never did make the journey along the tape. The robot seemed to do fine along the straight aways, but would be unsuccessful in making the turn.
 
 # Discussion
+The code functioned so as a series of `if else` statements.
 A large portion of the lab was spent writing the code. An ```if else``` loop was used. We alternated between having the ultimate else statement being both light sensors being over the tape and both light sensors being over the tile.
 
 Ultimately the car was not able to correctly follow the course outlined in tape. However, we believe this was in part due to the front end of the front not being close enough to the ground among other things. Due to the time allotment of lab, we were not able to fully calibrate the car and fix all of the issues we encountered. In addition to this, towards the end of lab, the batteries to the car started to die, and this caused a slight difference in the voltage readings that were being received and overall affected our voltage threshold. 
