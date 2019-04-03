@@ -90,10 +90,13 @@ void loop() {
 In order to ensure that the car followed the line, the car needed to be calibrated. This had to be done experimentally which included reading the different voltages produced by the light sensors when the car was over either the black tape or over the white tile. 
 
 # Test Results
-Unfortunately, the robot never did make the journey along the tape. The robot seemed to do fine along the straight aways, but would be unsuccessful in making the turn.
+Unfortunately, the robot never did make the journey along the tape. The robot seemed to do fine along the straight-aways, but was unsuccessful in making the turn.
 
 # Discussion
-The code functioned so as a series of `if else` statements.
-A large portion of the lab was spent writing the code. An ```if else``` loop was used. We alternated between having the ultimate else statement being both light sensors being over the tape and both light sensors being over the tile.
+The code functions as a series of ```else if``` statements. Before ```void setup```, all of the involved physical pins are established in the program. The voltage threshold that is the point the sensor defines changing from tile to tape and back is also established.
 
-Ultimately the car was not able to correctly follow the course outlined in tape. However, we believe this was in part due to the front end of the front not being close enough to the ground among other things. Due to the time allotment of lab, we were not able to fully calibrate the car and fix all of the issues we encountered. In addition to this, towards the end of lab, the batteries to the car started to die, and this caused a slight difference in the voltage readings that were being received and overall affected our voltage threshold. 
+In the ```void loop``` section of the code, ```serial.print``` functions display the voltages from the light sensors so that what the car is "seeing" is observable and the threshold can be adjusted if necessary. The initial ```if``` statement is for if both of the light sensors are over the tile. In this case, the car drives straight forward. The ```else if``` statements defined that if only one light sensor is over the tile, the motor on that side spins faster to put the car back on track. The final ```else``` defines that if both light sensors are over tape, the car spins 180 degrees and continues back along the track again.
+
+A large portion of the lab was spent writing the code. An ```else if``` loop was used. Initially, our code had the final ```else``` statement define when the car was along a straight-away. We switched to the code seen above because we were having many difficulties and decided that changing the code may help.
+
+Ultimately the car was not able to correctly follow the course outlined in tape. However, we believe this was in part due to the front end of the front not being close enough to the ground among other things. We attempted to weigh the front of the car down but the dead weight was not stable and its movement on top of the car affected the car's course. Due to the time allotment of lab, we were not able to fully calibrate the car and fix all of the issues we encountered. In addition to this, towards the end of lab, the batteries to the car started to die, and this caused a slight difference in the voltage readings that were being received and overall affected our voltage threshold.
