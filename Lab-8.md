@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
-The purpose of this lab was to get familiar with using transistors and transistor switches in circuits. A series of different circuits were to help with this objective. In addition to this Arduino was incorporated into the lab at the end in which code was written so that a fan would turn on and then turn off?
+The purpose of this lab was to get familiar with using transistors and transistor switches in circuits and understanding how they effect the circuits they're a part of. A series of different circuits were built to help with this objective. Additionally, a new Arduino concept was incorporated into the lab in which a counter was used to continuously count up and down.
 
 # Materials
 * JAMECO Breadboard JE27
@@ -15,6 +15,7 @@ The purpose of this lab was to get familiar with using transistors and transisto
 * Arduino
 * wires
 * Global  Specialties 1301A Power Supply
+
 # Assembly Procedures
 Build Circuit 1 following the schematic below:
 
@@ -43,18 +44,25 @@ For Circuit 6, disconnect the potentiometer from Circuit 5. The potentiometer wi
 * Fluke 87 True RMS Multimeter
 * MY 69 Multimeter
 * Precision 815
+* Arduino IDE
 
 # Test Procedures
-Before building any circuits, measure the resistance of each resistor using the Fluke and record the values. 
-After building Circuit 1, measure the voltage from each of the designated test points (indicated as T#) when the switch is on and when the switch is off. Then measure the voltage across the R1, the LED, and the switch. Using Ohm's law calculate the current through the LED.
+Before building any circuits, measure the actual resistance of each resistor using the Fluke and record the values.
 
-After building Circuit 2, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the switch is on and when the switch is off. Then measure the voltage across the R1 and R2, the LED, and the switch. Using Ohm's law calculate the current through the LED and R2 for when the switch is on and when the switch is off.
+###Circuit 1
+Measure the voltage from each of the designated test points **(indicated as T#)** when the switch is on and when the switch is off. Then measure the voltage across R1, the LED, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law calculate the current through the LED in both cases.
 
-After building Circuit 3, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the LED is just barely glowing. Then measure the voltage across the R1, R2, and the LED. Then repeat the process after increasing the brightness of the LED by adjusting the potentiometer slightly. Repeat this process again until 4 Midpoints as well as the voltage measurements for when the LED is at full brightness have been recorded. Using Ohm's law calculate the current through the LED, R2, and the Gain for when each the 6 measurement points. 
+###Circuit 2
+Measure the voltage from each of the designated test points **(indicated as T# in the above schematic)** when the switch is on and when the switch is off. Then measure the voltage across R1, the LED, R2, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law, calculate the current through the LED and R2 for both cases.
 
-After building Circuit 4, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the switch is on and when the switch is off. Then measure the voltage across the R1 and R2, the motor, and the switch. Using Ohm's law calculate the current through the motor and R2 for when the switch is on and when the switch is off.
+###Circuit 3
+Measure the voltage from each of the designated test points **(indicated as T# in the above schematic)** when the LED is just barely glowing. Then measure the voltage across R1, R2, and the LED. Using Ohm's law, calculate the current through the LED and R2. Calculate the gain by dividing the current through the LED by the current through R2. Repeat this process after increasing the brightness of the LED by adjusting the potentiometer slightly. This process is to be repeated 5 times. One of the repeats should be when the LED is just at its brightest and the other four should be midpoints between this brightest setting and when the LED is just barely glowing.
 
-After building Circuit 5, measure the voltage from each of the designated test points (indicated as T# in the above schematic) when the fan is just barely turning. Then measure the voltage across the R1, R2, and the motor. Then repeat the process after increasing the fan speed by adjusting the potentiometer slightly. Repeat this process again until 4 Midpoints as well as the voltage measurements for when the fan is at full speed have been recorded. Using Ohm's law calculate the current through the motor, R2, and the Gain for when each the 6 measurement points.
+###Circuit 4
+Measure the voltage from each of the designated test points **(indicated as T# in the above schematic)** when the switch is on and when the switch is off. Then measure the voltage across R1, R2, the motor, and the switch. Do this twice, once each for when the switch is on and off. Using Ohm's law calculate the current through the motor and R2 for when the switch is on and when the switch is off.
+
+###Circuit 5
+Measure the voltage from each of the designated test points **(indicated as T# in the above schematic)** when the fan is just barely turning. Then measure the voltage across R1, R2, and the motor. Using Ohm's law calculate the current through the motor, R2. Calculate the gain by dividing the current through the motor by the current through R2. Repeat this process after increasing the speed of the fan by adjusting the potentiometer slightly. This process is to be repeated 5 times. One of the repeats should be when the fan is just at its fastest and the other four should be midpoints between this fastest setting and when the fan is just barely turning.
 
 # Test Results
 Resistor Values:
