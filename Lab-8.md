@@ -93,11 +93,12 @@ Circuit 5:
 
 ### Regarding Circuit 2
 **Q1: How  does  the  current through the button compare between circuits 1 and 2?**
+
 The current through the button was not calculated in either of these circuits.
 
 **Q2: What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
      
- VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V. The measured voltage across the transistor is 75 times smaller than the maximum voltage drop. When the switch is off, VCE= 3.54V. This is much larger than the 1.2V maximum. 
+VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V. The measured voltage across the transistor is 75 times smaller than the maximum voltage drop. When the switch is off, VCE= 3.54V. This is much larger than the 1.2V maximum. 
 
 Q3?: In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages. We need this for both the LED and the motor.
      
