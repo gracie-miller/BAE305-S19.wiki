@@ -103,9 +103,11 @@ VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V a
 ### Regarding Circuit 3
 **In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages. We need this for both the LED and the motor.**
      
-I dont know what the input voltages are, or am I dumb?
-I don't understand either???
-   Like we didn't measure the voltage as we changed the potentiometer, we just spun it.
+*I dont know what the input voltages are, or am I dumb?*
+
+*I don't understand either???*
+
+*Like we didn't measure the voltage as we changed the potentiometer, we just spun it.*
 
 ### Regarding Circuit 4
 **What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?**
@@ -114,13 +116,16 @@ When the motor is on, VCE= 0.07V. This is 4.375 times larger than the VCE for th
 
 **How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
      
-There is 4.77 amps going through the motor. There was only 2.04 Amps going through the LED. If the switch was only just barely able to meet the current requirements of the LED, it could not support the motor without the transistor because there was more than twice the current going through the motor than the LED. 
+There were 4.77 amps going through the motor. There were only 2.04 Amps going through the LED. If the switch was only just barely able to meet the current requirements of the LED, it could not support the motor without the transistor because there was more than twice the current going through the motor than the LED. 
 
 ### Regarding Circuit 5
 **In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages.**
 
-????? I'm sorry, I don't know what the input voltages are about.
+*????? I'm sorry, I don't know what the input voltages are about.*
 
 ### Regarding the Entire Lab
 **How does the gain and saturation voltage vary between the circuit configurations?**
 
+The only circuits we measured gain in were Circuits 3 and 5. At the lowest settings for both circuits, the gain was 65.59 in Circuit 3 and 87.55 in Circuit 5. At the highest settings for both, the gain was 35.77 in Circuit 3 and 111.97 in Circuit 5. Increase in intensity lowered the gain for Circuit 3 but raised it for Circuit 5. The parallel component in Circuit 5 may be why the gain increased instead of decreasing like in Circuit 3.
+
+*I bet having the graphs from the earlier questions would help with analyzing the saturation voltage variance :///*
