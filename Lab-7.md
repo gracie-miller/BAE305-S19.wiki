@@ -87,7 +87,7 @@ void loop() {
  * USB cord
 
 # Test Procedures
-In order to ensure that the car followed the line, the car needed to be calibrated. This had to be done experimentally which included reading the different voltages produced by the light sensors when the car was over either the black tape or over the white tile. 
+In order to ensure that the car followed the line, the threshold to define the difference between tile and tape needed to be determined. This was done experimentally both by simply holding the car so that its line sensors were either over tape or tile and also in practice by letting the car attempt the course.
 
 # Test Results
 Unfortunately, the robot never did make the journey along the tape. The robot seemed to do fine along the straight-aways, but was unsuccessful in making the turn.
