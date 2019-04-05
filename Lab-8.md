@@ -38,8 +38,32 @@ Build Circuit 5 following the schematic below:
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab08%20Pictures/Lab08%20C5.png)
 
 Circuit 6:
-For Circuit 6, disconnect the potentiometer from Circuit 5. The potentiometer will be replaced by the Arduino with a PWM capable pin from the Arduino in Test position 6.
+For Circuit 6, disconnect the potentiometer from Circuit 5. The potentiometer will be replaced by the Arduino with a PWM capable pin from the Arduino in Test position 6. After assembling the Circuit 6, write the code as seen below so that the fan is off for 10 seconds, ramps up for 30 seconds, runs at full speed for 10 seconds, and ramps down for 30 seconds before the process repeats. 
 
+```
+void setup() {
+  // put your setup code here, to run once:
+Serial.begin (9600);
+pinMode(7, OUTPUT);
+}
+
+void loop() {
+ delay (1000); // put your main code here, to run repeatedly:
+for (int i=0; i<=100; i++)
+{
+  Serial.println (i);
+ analogWrite (7, i+130);
+  delay(250);
+}
+delay (1000);
+for (int i= 100; i>=0; i--)
+{Serial.println(i);
+analogWrite (7, i+120);
+delay (250);
+}
+analogWrite(7,0);
+}
+```
 # Test Equipment
 * Fluke 87 True RMS Multimeter
 * MY 69 Multimeter
@@ -63,6 +87,9 @@ Measure the voltage from each of the designated test points *(indicated as T# in
 
 ### Circuit 5
 Measure the voltage from each of the designated test points *(indicated as T# in the above schematic)* when the fan is just barely turning. Then measure the voltage across R1, R2, and the motor. Using Ohm's law, calculate the current through the motor and R2. Calculate the gain by dividing the current through the motor by the current through R2. Repeat this process after increasing the speed of the fan by adjusting the potentiometer slightly. This process is to be repeated 5 times. One of the repeats should be when the fan is just at its fastest and the other four should be midpoints between this fastest setting and when the fan is just barely turning.
+
+### Circuit 6
+Circuit 6 required minimal testing that just involved experimenting with the code in order to get the ramp up and ramp down timing correct. 
 
 # Test Results
 Resistor Values:
