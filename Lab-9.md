@@ -1,0 +1,42 @@
+# Lab 10 - Android Programming
+
+## By: Gracie Miller and Rachel Rohrer
+# Summary
+The purpose of this lab was to gain experience using coding blocks provided by the MIT App Inventor program to develop an app for an Android. For this lab we developed an app that would simulate? a MAD LIB. Ultimately we were not able to work out all the issues we ran into within the allotted time of the lab. 
+
+# Materials
+* Android phone
+* Laptop device?
+* MIT App Inventor program
+
+
+# Assembly Procedures
+
+On the first screen of the app, a list of text boxes appear as well as a button to continue to the next screen. The screen as seem on an Android phone can be seen below. Additionally, the blocks used for this screen are shown below. 
+
+***insert screenshots*** 
+
+On the second screen, another list of text boxes appears as well as two buttons (one to continue to the next page and another to view the previous screen). The screen can be seen below in addition to the blocks used to for this screen. 
+
+*** insert screenshots ***
+
+On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a story story. The final screen and its blocks can be seen below.
+
+*** insert screenshots ***
+
+# Test Procedures
+Testing procedures for this lab include, running the app on the Android phone to ensure that all of the entered text appeared in the appropriate place in the final screen. 
+
+
+# Test Results
+Ultimately, not all of the entered texts appeared in the final screen as they were initially planned to. 
+
+# Discussion
+
+The app was designed so that on the first screen that appears, the user would enter a word or short phase that corresponded with the part of speech that was given in the hint. On the final page, a short story would be revealed with the words that the user entered (similar to a MAD LIB). This app could be used by anyone who can read. 
+
+On the first page, a list was initialized so that when the user pushed the button to continue to the next page, all of the information they entered into the text boxes on page 1 would be saved.  On the second page, another list was created and was appended and added to the end of the first list created on page 1. This information was to be saved when the user pushed the button to continue to the last page.
+
+On the last page, all of the information that was entered on previous screens is called so that it is supposed to be entered in the appropriate place within the mad lib. 
+
+In the process of creating this app, there was one primary issue that caused the app not to operate correctly. The information that was entered on the second page of the app was not stored and displayed correctly on the final page. All of the information from the first page was displayed correctly on the final page. Unfortunately, there was not enough time allotted for the lab for us to be able to resolve this issue. If given more time, we would have been able to research the issue in more detail and hopefully find a solution to the problem. 
