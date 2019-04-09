@@ -18,11 +18,11 @@ On the first screen of the app, a list of text boxes appear as well as a button 
 
 On the second screen, another list of text boxes appears as well as two buttons (one to continue to the next page and another to view the previous screen). The screen can be seen below in addition to the blocks used to for this screen. 
 
-*** insert screenshots ***
+***insert screenshots***
 
 On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a story story. The final screen and its blocks can be seen below.
 
-*** insert screenshots ***
+***insert screenshots***
 
 # Test Procedures
 Testing procedures for this lab include, running the app on the Android phone to ensure that all of the entered text appeared in the appropriate place in the final screen. 
