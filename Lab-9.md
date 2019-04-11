@@ -23,6 +23,9 @@ On the second screen, another list of text boxes appears as well as two buttons 
 On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a story story. The final screen and its blocks can be seen below.
 
 ***insert screenshots***
+Screen 3 Blocks:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen3%20blocks.png)
 
 # Test Procedures
 Testing procedures for this lab include, running the app on the Android phone to ensure that all of the entered text appeared in the appropriate place in the final screen. 
