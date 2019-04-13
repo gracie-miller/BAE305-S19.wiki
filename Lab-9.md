@@ -42,7 +42,7 @@ Screen 3 Blocks:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen3%20blocks.png)
 
-[aia code](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/BAE305.aia)
+[.aia source code](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20(1).aia)
 
 # Test Procedures
 Testing procedures for this lab include, running the app on the Android phone to ensure that all of the entered text appeared in the appropriate place in the final screen. 
