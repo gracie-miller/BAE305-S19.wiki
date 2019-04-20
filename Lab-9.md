@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
-The purpose of this lab was to gain experience using coding blocks provided by the MIT App Inventor program to develop an app for an Android. For this lab we developed an app that would simulate? a MAD LIB. Ultimately we were not able to work out all the issues we ran into within the allotted time of the lab. 
+The purpose of this lab was to gain coding experience using coding blocks provided by the MIT App Inventor program. These blocks were to be used to create an app for an android phone. The app we developed simulated a MAD LIB. Much of the difficulty came from trying to transfer lists from one page to the next. Ultimately, we were not able to work out all the issues we ran into within the allotted time of the lab. 
 
 # Materials
 * Android phone
