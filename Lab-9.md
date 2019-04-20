@@ -14,9 +14,9 @@ The purpose of this lab was to gain experience using coding blocks provided by t
 
 On the first screen of the app, a list of text boxes appear as well as a button to continue to the next screen. The screen as seem on an Android phone can be seen below. Additionally, the blocks used for this screen are shown below. 
 
-***insert screenshots*** 
-
 Screen 1 Layout:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-27-53.png)
 
 Screen 1 Blocks:
 
@@ -24,9 +24,9 @@ Screen 1 Blocks:
 
 On the second screen, another list of text boxes appears as well as two buttons (one to continue to the next page and another to view the previous screen). The screen can be seen below in addition to the blocks used to for this screen. 
 
-***insert screenshots***
-
 Screen 2 Layout:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-26-23.png)
 
 Screen 2 Blocks:
 
@@ -34,9 +34,9 @@ Screen 2 Blocks:
 
 On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a story story. The final screen and its blocks can be seen below.
 
-***insert screenshots***
-
 Screen 3 Layout:
+
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-26-37.png)
 
 Screen 3 Blocks:
 
