@@ -50,10 +50,10 @@ The coding blocks used to create the final screen are shown below:
 [.aia source code](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20(1).aia)
 
 # Test Procedures
-Testing procedures for this lab include, running the app on the Android phone to ensure that all of the entered text appeared in the appropriate place in the final screen. 
+Testing procedures for this lab consisted of running the app on an android phone to ensure that all of the entered text appeared in the appropriate place on the final screen. 
 
 # Test Results
-Ultimately, not all of the entered texts appeared in the final screen as they were initially planned to. 
+Ultimately, not all of the entered texts appeared in the final screen as they were initially planned to. The words inputted on the first screen would appear as they should on the final screen, but
 
 # Discussion
 
