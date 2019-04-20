@@ -13,37 +13,37 @@ The purpose of this lab was to gain coding experience using coding blocks provid
 
 The app consists of three screens. On the first screen, a list of text boxes that prompt a user to input certain types of words appear as well as a button to continue to the next screen. The screen as seen by a user can be seen below: 
 
-Screen 1 Layout:
+###Screen 1 Layout
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-27-53.png)
 
 The coding blocks used to create this screen are shown below:
 
-Screen 1 Blocks:
+###Screen 1 Blocks
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen1%20blocks.png)
 
 On the second screen, another list of text boxes appears as well as two buttons: one to continue to the next page and another to view the previous screen. This screen as seen by the user is shown below:
 
-Screen 2 Layout:
+###Screen 2 Layout
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-26-23.png)
 
 The coding blocks used to create the second screen are shown here:
 
-Screen 2 Blocks:
+###Screen 2 Blocks
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen2%20blocks.png)
 
 On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a short story. The final screen can be seen below:
 
-Screen 3 Layout:
+###Screen 3 Layout
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-26-37.png)
 
 The coding blocks used to create the final screen are shown below:
 
-Screen 3 Blocks:
+###Screen 3 Blocks
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen3%20blocks.png)
 
