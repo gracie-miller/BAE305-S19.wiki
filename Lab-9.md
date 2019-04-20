@@ -6,37 +6,42 @@ The purpose of this lab was to gain coding experience using coding blocks provid
 
 # Materials
 * Android phone
-* Laptop device?
+* Laptop
 * MIT App Inventor program
-
 
 # Assembly Procedures
 
-On the first screen of the app, a list of text boxes appear as well as a button to continue to the next screen. The screen as seem on an Android phone can be seen below. Additionally, the blocks used for this screen are shown below. 
+The app consists of three screens. On the first screen, a list of text boxes that prompt a user to input certain types of words appear as well as a button to continue to the next screen. The screen as seen by a user can be seen below: 
 
 Screen 1 Layout:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-27-53.png)
 
+The coding blocks used to create this screen are shown below:
+
 Screen 1 Blocks:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen1%20blocks.png)
 
-On the second screen, another list of text boxes appears as well as two buttons (one to continue to the next page and another to view the previous screen). The screen can be seen below in addition to the blocks used to for this screen. 
+On the second screen, another list of text boxes appears as well as two buttons: one to continue to the next page and another to view the previous screen. This screen as seen by the user is shown below:
 
 Screen 2 Layout:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-26-23.png)
 
+The coding blocks used to create the second screen are shown here:
+
 Screen 2 Blocks:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Lab%2010/Screen2%20blocks.png)
 
-On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a story story. The final screen and its blocks can be seen below.
+On the third and final screen, the words that were entered into the text boxes from previous pages are organized into a short story. The final screen can be seen below:
 
 Screen 3 Layout:
 
 ![](https://github.com/gracie-miller/BAE305-S19/blob/master/Screenshot_2019-04-03-16-26-37.png)
+
+The coding blocks used to create the final screen are shown below:
 
 Screen 3 Blocks:
 
@@ -46,7 +51,6 @@ Screen 3 Blocks:
 
 # Test Procedures
 Testing procedures for this lab include, running the app on the Android phone to ensure that all of the entered text appeared in the appropriate place in the final screen. 
-
 
 # Test Results
 Ultimately, not all of the entered texts appeared in the final screen as they were initially planned to. 
