@@ -130,11 +130,7 @@ VCE = 0.016 when the switch is on. This is much lower than the maximum of 1.2V a
 ### Regarding Circuit 3
 **In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages. We need this for both the LED and the motor.**
      
-*I dont know what the input voltages are, or am I dumb?*
-
-*I don't understand either???*
-
-*Like we didn't measure the voltage as we changed the potentiometer, we just spun it.*
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%208%20Table%20and%20Graph%20Circuit%203.png)
 
 ### Regarding Circuit 4
 **What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?**
@@ -148,7 +144,7 @@ There were 4.77 amps going through the motor. There were only 2.04 Amps going th
 ### Regarding Circuit 5
 **In  your  lab  report,  create  a  table  and  a graph  showing  IB,  IC,  Gain,  and  VCE for  the  various  input voltages.**
 
-*????? I'm sorry, I don't know what the input voltages are about.*
+![](https://github.com/gracie-miller/BAE305-S19/blob/master/BAE305%20Lab%208%20Table%20and%20Graph%20Circuit%205.png)
 
 ### Regarding the Entire Lab
 **How does the gain and saturation voltage vary between the circuit configurations?**
