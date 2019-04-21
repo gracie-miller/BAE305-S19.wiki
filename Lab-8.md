@@ -2,7 +2,7 @@
 
 ## By: Gracie Miller and Rachel Rohrer
 # Summary
-The purpose of this lab was to get familiar with using transistors and transistor switches in circuits and understanding how they effect the circuits they're a part of. A series of different circuits were built to help with this objective. Additionally, a new Arduino concept was incorporated into the lab in which a counter was used to continuously count up and down.
+The purpose of this lab was to become familiar with using transistors and transistor switches in circuits and understanding how they effect the circuits they're a part of. A series of different circuits were built to help with this objective. Additionally, a new Arduino concept was incorporated into the lab in which a counter was used to continuously count up and down.
 
 # Materials
 * JAMECO Breadboard JE27
